@@ -13,5 +13,7 @@ Re-architecture High-level goals:
 - [ ] Implement a robust set of API endpoints that will enable creation of more complex, interactive clients
 - [ ] (In Progress) Create a proof of concept browser based client with WebGL 
 
+[View Changes](https://github.com/moe-serifu-circle/moe-serifu-agent/compare/master...jghibiki:master)
+
 
 \*Natively by the daemon means that when a script is being run by the daemon, any interactions with the api will be called natively within the daemon and will not require using the REST or web sockets endpoints directly.
