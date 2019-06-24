@@ -12,6 +12,7 @@ Re-architecture High-level goals:
 - [ ] Re-architecting the plugin interface to allow plugins access to the database and api
 - [ ] Implement a robust set of API endpoints that will enable creation of more complex, interactive clients
 - [ ] (In Progress) Create a proof of concept browser based client with WebGL 
+- [ ] (In Progress/Testing) Update event-ing model to a publisher-subscriber pattern to reduce the number of asyncio.Queues being used.
 
 [View Changes to project](https://github.com/moe-serifu-circle/moe-serifu-agent/compare/master...jghibiki:master)
 
